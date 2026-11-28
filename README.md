@@ -1,1 +1,5 @@
 # redis
+
+## License
+
+[MIT](LICENSE)
